@@ -471,7 +471,9 @@
    color: var(--primary);
    font-weight: 600;
  }
- 
+
+
+
 
 
 
@@ -562,7 +564,7 @@
    background: var(--bg-soft);
    color: var(--text);
  }
- 
+
  .listing-card .facility input {
    width: auto;
    accent-color: var(--primary);
@@ -571,5 +573,345 @@
  @media (max-width: 600px) {
    .form-grid {
      grid-template-columns: 1fr;
+   }
+ }
+
+
+
+
+
+
+
+ /* Renter Preferences page */
+ .preference-page {
+   min-height: calc(100vh - 70px);
+   background: var(--bg-soft);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 30px 16px;
+ }
+
+ .preference-card {
+   background: #fff;
+   width: 100%;
+   max-width: 560px;
+   padding: 34px 30px;
+   border-radius: 16px;
+   box-shadow: 0 10px 40px rgba(79, 70, 229, 0.12);
+ }
+
+ .preference-card h2 {
+   font-size: 24px;
+   margin-bottom: 4px;
+ }
+
+ .preference-subtitle {
+   color: var(--muted);
+   margin-bottom: 22px;
+ }
+
+ .preference-card label {
+   display: block;
+   font-size: 14px;
+   font-weight: 600;
+   margin: 14px 0 6px;
+ }
+
+ .preference-card input,
+ .preference-card select {
+   width: 100%;
+   padding: 12px 14px;
+   border: 1px solid var(--border);
+   border-radius: 8px;
+   font-size: 15px;
+   background: #fff;
+   outline: none;
+   transition: border 0.2s;
+ }
+
+ .preference-card input:focus,
+ .preference-card select:focus {
+   border-color: var(--primary);
+ }
+
+ .preference-card label.facility {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   margin: 0;
+   padding: 10px 12px;
+   border: 1px solid var(--border);
+   border-radius: 8px;
+   font-weight: 500;
+   color: var(--muted);
+   cursor: pointer;
+ }
+
+ .preference-card label.facility.active {
+   border-color: var(--primary);
+   background: var(--bg-soft);
+   color: var(--text);
+ }
+
+ .preference-card .facility input {
+   width: auto;
+   accent-color: var(--primary);
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Results page */
+ .results-page {
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 32px 16px;
+ }
+
+ .results-header {
+   margin-bottom: 24px;
+ }
+
+ .results-header h2 {
+   font-size: 28px;
+   margin-bottom: 4px;
+ }
+
+ .results-header p {
+   color: var(--muted);
+   margin-bottom: 8px;
+ }
+
+ .results-edit {
+   color: var(--primary);
+   font-weight: 600;
+ }
+
+ .results-list {
+   display: flex;
+   flex-direction: column;
+   gap: 16px;
+ }
+
+ .result-card {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 16px;
+   background: #fff;
+   border: 1px solid var(--border);
+   border-radius: 14px;
+   padding: 20px 24px;
+   transition: transform 0.2s, box-shadow 0.2s;
+ }
+
+ .result-card:hover {
+   transform: translateY(-3px);
+   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+ }
+
+ .result-info h3 {
+   font-size: 20px;
+   margin-bottom: 2px;
+ }
+
+ .result-meta {
+   color: var(--muted);
+   font-size: 14px;
+ }
+
+ .result-rent {
+   font-weight: 700;
+   color: var(--primary);
+   margin: 6px 0 10px;
+ }
+
+ .result-facilities {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+ }
+
+ .chip {
+   padding: 4px 12px;
+   border-radius: 999px;
+   font-size: 13px;
+   font-weight: 600;
+   background: var(--bg-soft);
+   color: var(--primary);
+ }
+
+ .chip.off {
+   background: #f3f4f6;
+   color: #9ca3af;
+   text-decoration: line-through;
+ }
+
+ .match-badge {
+   min-width: 78px;
+   text-align: center;
+   padding: 10px 14px;
+   border-radius: 12px;
+   font-size: 20px;
+   font-weight: 700;
+ }
+
+ .match-badge.high {
+   background: #dcfce7;
+   color: #166534;
+ }
+
+ .match-badge.medium {
+   background: #fef3c7;
+   color: #92400e;
+ }
+
+ .match-badge.low {
+   background: #fee2e2;
+   color: #991b1b;
+ }
+
+ .results-empty {
+   text-align: center;
+   padding: 70px 20px;
+ }
+
+ .results-empty h2 {
+   margin-bottom: 8px;
+ }
+
+ .results-empty p {
+   color: var(--muted);
+   margin-bottom: 20px;
+ }
+
+ @media (max-width: 600px) {
+   .result-card {
+     flex-direction: column;
+     align-items: flex-start;
+   }
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Room Details page */
+ .details-page {
+   max-width: 720px;
+   margin: 0 auto;
+   padding: 32px 16px;
+ }
+
+ .back-link {
+   display: inline-block;
+   color: var(--primary);
+   font-weight: 600;
+   margin-bottom: 16px;
+ }
+
+ .details-card {
+   background: #fff;
+   border: 1px solid var(--border);
+   border-radius: 16px;
+   padding: 30px;
+   box-shadow: 0 10px 40px rgba(79, 70, 229, 0.08);
+ }
+
+ .details-top {
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   gap: 16px;
+ }
+
+ .details-top h2 {
+   font-size: 28px;
+ }
+
+ .details-top .match-badge {
+   white-space: nowrap;
+   font-size: 16px;
+ }
+
+ .details-address {
+   color: var(--muted);
+ }
+
+ .details-rent {
+   font-size: 24px;
+   font-weight: 700;
+   color: var(--primary);
+   margin: 12px 0 20px;
+ }
+
+ .details-grid {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 12px;
+   margin-bottom: 24px;
+ }
+
+ .details-item {
+   background: var(--bg-soft);
+   border-radius: 10px;
+   padding: 14px 16px;
+ }
+
+ .details-item span {
+   display: block;
+   color: var(--muted);
+   font-size: 13px;
+   margin-bottom: 2px;
+ }
+
+ .details-item strong {
+   font-size: 17px;
+ }
+
+ .details-card h3 {
+   font-size: 18px;
+   margin-bottom: 10px;
+ }
+
+ .contact-box {
+   margin-top: 28px;
+   padding: 20px;
+   border: 1px dashed var(--primary);
+   border-radius: 12px;
+   background: #fafaff;
+ }
+
+ .contact-box p {
+   font-size: 18px;
+   font-weight: 600;
+   margin-bottom: 12px;
+ }
+
+ @media (max-width: 600px) {
+   .details-top {
+     flex-direction: column;
    }
  }

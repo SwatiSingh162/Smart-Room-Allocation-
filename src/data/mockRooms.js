@@ -1,0 +1,17 @@
+// Sample rooms for now. This list will come from the database once the backend is ready.
+const mockRooms = [
+    { id: 1, location: 'Vijay Nagar', roomType: 'Shared Room', rent: 5000, roomSize: 120, totalBeds: 3, availableBeds: 1, address: 'Near Satya Sai Square', wifi: true, water: true, furnished: false, parking: true, ownerName: 'Rakesh Sharma', contact: '9876500001' },
+    { id: 2, location: 'Palasia', roomType: '1BHK', rent: 8500, roomSize: 350, totalBeds: 2, availableBeds: 2, address: 'Near Palasia Square', wifi: true, water: false, furnished: true, parking: true, ownerName: 'Sunita Verma', contact: '9876500002' },
+    { id: 3, location: 'Rajwada', roomType: 'Single Room', rent: 6000, roomSize: 100, totalBeds: 1, availableBeds: 1, address: 'Near Rajwada Palace', wifi: false, water: true, furnished: false, parking: false, ownerName: 'Anil Jain', contact: '9876500003' },
+    { id: 4, location: 'Vijay Nagar', roomType: 'Single Room', rent: 6500, roomSize: 110, totalBeds: 1, availableBeds: 1, address: 'Near Scheme 78', wifi: true, water: true, furnished: true, parking: false, ownerName: 'Pooja Gupta', contact: '9876500004' },
+    { id: 5, location: 'Bhawarkuan', roomType: 'Shared Room', rent: 3500, roomSize: 90, totalBeds: 4, availableBeds: 2, address: 'Near IPS Academy', wifi: true, water: true, furnished: false, parking: true, ownerName: 'Mahesh Patel', contact: '9876500005' },
+    { id: 6, location: 'Sapna Sangeeta', roomType: '2BHK', rent: 12000, roomSize: 600, totalBeds: 4, availableBeds: 2, address: 'Sapna Sangeeta Road', wifi: true, water: true, furnished: true, parking: true, ownerName: 'Neha Agrawal', contact: '9876500006' },
+    { id: 7, location: 'Scheme 54', roomType: 'Shared Room', rent: 4500, roomSize: 130, totalBeds: 3, availableBeds: 1, address: 'Near Scheme 54 market', wifi: false, water: true, furnished: true, parking: false, ownerName: 'Vikram Singh', contact: '9876500007' },
+    { id: 8, location: 'Annapurna', roomType: '1BHK', rent: 7000, roomSize: 300, totalBeds: 2, availableBeds: 1, address: 'Near Annapurna Mandir', wifi: true, water: false, furnished: false, parking: true, ownerName: 'Kavita Joshi', contact: '9876500008' },
+    { id: 9, location: 'Palasia', roomType: 'Shared Room', rent: 5500, roomSize: 140, totalBeds: 3, availableBeds: 2, address: 'Near Palasia Chauraha', wifi: true, water: true, furnished: true, parking: false, ownerName: 'Deepak Mishra', contact: '9876500009' },
+    { id: 10, location: 'Vijay Nagar', roomType: '1BHK', rent: 9000, roomSize: 380, totalBeds: 2, availableBeds: 2, address: 'Vijay Nagar main road', wifi: true, water: true, furnished: true, parking: true, ownerName: 'Ritu Saxena', contact: '9876500010' },
+    { id: 11, location: 'Rajwada', roomType: 'Shared Room', rent: 3000, roomSize: 80, totalBeds: 4, availableBeds: 3, address: 'Inside Rajwada market', wifi: false, water: false, furnished: false, parking: false, ownerName: 'Sanjay Tiwari', contact: '9876500011' },
+    { id: 12, location: 'Bhawarkuan', roomType: 'Single Room', rent: 5000, roomSize: 105, totalBeds: 1, availableBeds: 1, address: 'Bhawarkuan Chauraha', wifi: true, water: true, furnished: false, parking: true, ownerName: 'Meena Rathore', contact: '9876500012' },
+]
+
+export default mockRooms 

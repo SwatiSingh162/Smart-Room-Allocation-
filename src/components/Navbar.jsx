@@ -13,6 +13,7 @@ function Navbar() {
                     <NavLink to="/">Home</NavLink>
                     <NavLink to="/login">Login</NavLink>
                     <NavLink to="/add-listing">Add Room</NavLink>
+                    <NavLink to="/preferences">Find Room</NavLink>
                     <Link to="/register" className="btn btn-sm">Get Started</Link>
                 </nav>
             </div>
